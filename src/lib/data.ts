@@ -1,7 +1,7 @@
 import type { ChatMsg, Member, SwapSession } from "@/types/member";
 export const members: Member[] = [
   { id: "1", name: "Dimas Kuncoro", role: "Fotografer", category: "kreatif", skills: ["Fotografi", "Editing"], wants: "Public speaking", rating: 4.9, sessions: 32, bio: "Fotografer lepas, senang berbagi teknik cahaya alami." },
-  { id: "2", name: "Michoyan Husna", role: "Pembicara", category: "komunikasi", skills: ["Public speaking", "Storytelling"], wants: "Desain UI", rating: 4.8, sessions: 21, bio: "Mentor debat kampus dan pembawa acara komunitas." },
+  { id: "2", name: "Husna Michoyan", role: "Pembicara", category: "komunikasi", skills: ["Public speaking", "Storytelling"], wants: "Desain UI", rating: 4.8, sessions: 21, bio: "Mentor debat kampus dan pembawa acara komunitas." },
   { id: "3", name: "Marsha Maharani", role: "Data Analyst", category: "data", skills: ["Data viz", "Excel"], wants: "Fotografi", rating: 4.7, sessions: 18, bio: "Mengubah data menjadi cerita yang mudah dipahami." },
   { id: "4", name: "Bimo Aryo", role: "UI Designer", category: "kreatif", skills: ["Desain UI", "Figma"], wants: "Data viz", rating: 4.8, sessions: 27, bio: "Desainer produk yang suka prototipe cepat." },
   { id: "5", name: "Nurul", role: "Penulis", category: "komunikasi", skills: ["Copywriting", "Storytelling"], wants: "Excel", rating: 4.6, sessions: 12, bio: "Penulis konten untuk startup dan komunitas." },

@@ -52,8 +52,8 @@ const TIPS = [
 
 const ACTIVITY = [
   { text: "Dimas Kuncoro menerima permintaan sesimu", time: "2 jam lalu" },
-  { text: "Pesan baru dari Michoyan Husna", time: "5 jam lalu" },
-  { text: "Sesi dengan Bima Saputra selesai", time: "Kemarin" },
+  { text: "Pesan baru dari Husna Michoyan", time: "5 jam lalu" },
+  { text: "Sesi dengan Bimo Aryo selesai", time: "Kemarin" },
 ];
 
 async function Trend() {
